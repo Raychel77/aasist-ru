@@ -1,0 +1,22 @@
+[theme]
+base = "dark"
+
+[theme.dark]
+primaryColor = "#5cdac7"
+backgroundColor = "#0c141d"
+secondaryBackgroundColor = "#192937"
+textColor = "#e6f0f5"
+borderColor = "#334958"
+
+[theme.light]
+primaryColor = "#08766d"
+backgroundColor = "#f8fafc"
+secondaryBackgroundColor = "#e8eff4"
+textColor = "#172d3a"
+borderColor = "#cddbe3"
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
