@@ -1,0 +1,49 @@
+{
+  "pretrained_path": "models/AASIST.pth",
+  "best_model_path": "models/best_ru_aasist.pth",
+  "threshold": 0.2845,
+  "pretrained_threshold": 0.999,
+  "sample_rate": 16000,
+  "nb_samp": 64600,
+  "trim_silence": true,
+  "loudness_norm_dbfs": -23,
+  "model_config": {
+    "nb_samp": 64600,
+    "first_conv": 128,
+    "filts": [
+      70,
+      [
+        1,
+        32
+      ],
+      [
+        32,
+        32
+      ],
+      [
+        32,
+        64
+      ],
+      [
+        64,
+        64
+      ]
+    ],
+    "gat_dims": [
+      64,
+      32
+    ],
+    "pool_ratios": [
+      0.5,
+      0.7,
+      0.5,
+      0.5
+    ],
+    "temperatures": [
+      2.0,
+      2.0,
+      100.0,
+      100.0
+    ]
+  }
+}
